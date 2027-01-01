@@ -23,3 +23,5 @@
 
  --> **Nemotron3 Nano running on AGX Thor, accessed via Open WebUI on iPad mini A17 Pro**
 <img width="744" height="1133" alt="image" src="https://github.com/user-attachments/assets/25c81a85-d1d8-4591-98ba-0f4d7e92f95c" />
+
+<img width="744" height="1133" alt="image" src="https://github.com/user-attachments/assets/48a959a3-5e97-486e-9c55-eea318eaa5dc" />
